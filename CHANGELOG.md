@@ -1,5 +1,51 @@
 # Journal des modifications
 
+## 0.9.0 — La campagne en cinq actes
+La campagne est réécrite en cinq actes, de la Forêt de Verdeclat au Trône du Volcan. Seize cartes ont été créées ou entièrement refaites, avec chacune son ambiance et ses sons. On y suit enfin l'Homme de Cendre. S'y ajoutent des écrans de Compétences, de Classe et de Forge en plein écran, et un refuge agrandi. Bon jeu !
+
+### La campagne en cinq actes
+- **Acte I — Forêt de Verdeclat**, **Acte II — Le Castel Sanguin**, **Acte III — La Route des Cendres**, **Acte IV — La Mer qui se retire**, **Acte V — Givre, Flèche et Faille**.
+- Un fil rouge : **Sévrin l'Archiviste**, l'Homme de Cendre, laisse ses traces de carte en carte. Il pille la Cloche des Profondeurs, vole le Cœur des Marées et brise les chaînes de la Flèche.
+- **Finale** au Trône du Volcan : Morgrath tombe, Sévrin boit ce qui reste du démon et devient **Sévrin-Morgrath** pour un dernier combat. Le trône explose, le monde se disperse : ce sont les **Terres errantes**, et Cliquetis conclut au refuge.
+- Chaque carte a sa propre musique, son ambiance sonore et sa météo (plus de réglages partagés par région).
+- Les anciennes sauvegardes qui avaient fini la campagne la gardent terminée.
+
+### Nouvelles cartes et cartes refaites
+- **Les Falaises du Castel** (fin de l'acte II) : descente en lacets du château vers la mer, pont de corde au-dessus d'un ravin et d'une cascade, longue-vue au belvédère, grotte des contrebandiers. Le temps doré tourne à l'orage pendant la descente, avec la foudre qui tombe sur la mer.
+- **La côte des pirates** (acte III) : Plage des Naufrageurs (faux feux à éteindre, phare qui se rallume), Gués du Corail (marée et requins), Galion Échoué (journal de bord), Repaire de Barbe-Cendre (palissade, fumoirs, navire amiral). Végétation tropicale, crabes qui fuient, épaves, pontons, eau propre à chaque carte.
+- **Les fonds marins** (acte IV) : Récif Turquoise lumineux, carcasse géante du Léviathan, Dunes Pâles et leurs herbiers, Fosse Silencieuse noire et bioluminescente avec ses cheminées sous-marines. Rayons de lumière, reflets au sol et algues qui ondulent.
+- **Le désert d'ossements** (acte IV) : Col des Ossements, un fond de mer asséché (croûte de sel, squelette de baleine, épaves) puis une nécropole engloutie qui refait surface ; Seuil de Pierre et son sanctuaire de grès aux runes bleues.
+- **La neige** (acte V) : Contreforts Gelés (fumerolles, camp, cascade gelée, sentier balisé) et Glacier des Chaînes (crevasses, ponts, chaînes géantes du Pic, glace translucide, poudrerie).
+- **La Flèche** (acte V) : tour givrée au-dessus d'un gouffre, chaînes du Pic qui vibrent puis cèdent, **Cœur de Cristal** prismatique, et la Faille qui rougeoie au fond du Passage du Crépuscule.
+- **Le volcan** (acte V) : Coulées Fumantes et Trône du Volcan, sur des crêtes de basalte au-dessus d'une mer de lave. Rigoles de lave, ponts de corde, orgues basaltiques, aiguilles d'obsidienne, forge de Morgrath et son trône.
+
+### Scènes et personnages
+- **Maëlle**, gardienne du phare, s'installe sur la plage du refuge ; **Ondine**, sirène exilée, dans sa baie.
+- Barbe-Cendre et la Cloche des Profondeurs, la Reine des Sirènes qui avoue sa trahison, le Cœur des Marées volé et la baie qui se vide, la stèle de la Flèche au Seuil de Pierre, le premier duel contre Sévrin au Cœur de Cristal, les chaînes qui cèdent au Passage du Crépuscule.
+- L'équipage du galion et les serviteurs de Sévrin sont couverts de cendre ; les noyés de la nécropole, d'algues.
+
+### Carte du monde
+- Une carte en relief pour chaque acte : la côte, la mer qui se retire, le Pic, la Flèche et le volcan.
+- Cartes nettes à toutes les résolutions (plus de pixels).
+
+### Écrans en plein écran
+- **Compétences** : nouvel écran et nouveau sélecteur de compétences et de supports.
+- **Classe** : arbre de classe en plein écran, colonne du Graveur de Runes comprise.
+- **Forge** : l'Enclume, plus vivante, avec ses animations et ses célébrations ; choix de l'objet dans un sélecteur, bouton Annuler, option pour passer l'animation ; une ligne forgée garde sa place ; forge automatique revue.
+- **Personnage → Améliorations** : des conseils pour la suite (emplacements vides, meilleure base à chercher, lignes à forger, points non dépensés).
+
+### Refuge
+- Île agrandie, **maison** où l'on entre (le coffre est dedans), **ferme** de 12 parcelles (semer, voir pousser, récolter), marchand, traces de pas dans le sable et l'herbe.
+- Cliquetis refait : un crâne spectral animé.
+
+### Sons
+- Nouvelles ambiances : volcan, neige, désert d'ossements, falaises, côte, fonds marins, Flèche.
+- Sons placés dans le décor : lave, vapeur, cascade, ressac, mouettes, cordages, chaînes, glace qui craque, cristal qui chante.
+
+### Corrections
+- L'herbe de certaines cartes ne s'affichait pas (erreur de shader).
+- Les virevoltants du désert ne remplissent plus le journal d'erreurs.
+
 ## 0.8.0 — Lames, rayons, hôtel des ventes et ligue Encre
 Deux nouvelles familles de mêlée avec leurs ombres, des rayons canalisés, un hôtel des ventes, la ligue Encre, le jeu en anglais et beaucoup de finitions. Bon jeu !
 
