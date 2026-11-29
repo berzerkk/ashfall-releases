@@ -1,5 +1,109 @@
 # Journal des modifications
 
+## 0.10.0 — Classifié
+La plus grosse mise à jour d'Ashfall. Une nouvelle ligue, **Classifié**, ouvre le Bureau et ses dix anomalies. Les héros en Solo reçoivent le **Reliquaire des Cendres**, la Voyante lit les **cartes de Présage**, et les **Hauts faits** gardent la trace de tout ce que vous accomplissez. Le voyage commence par une **BD d'introduction**, le héros prend la parole, et la campagne gagne de vrais gardiens, de nouvelles cartes et une passe complète sur ses décors. Bon jeu !
+
+### Ligue Classifié : le Bureau et ses anomalies
+- Le **Bureau** confine depuis des siècles des **anomalies**, des choses qui ne suivent pas les règles du monde. Les cendres ont fissuré les confinements : sur certaines cartes (campagne dès la 3e zone, Terres errantes), un **présage** étrange attend sur le chemin. Une statue de plâtre, des portes d'ascenseur, un ticket numéroté, une radio qui grésille… En approchant, l'anomalie vous **happe** dans son propre espace.
+- **Dix anomalies**, dix arènes et dix règles :
+  - **Le Témoin** : ne bouge que quand vous bougez, dans un musée la nuit.
+  - **L'Ascenseur Zéro** : tenir jusqu'à l'étage −13 dans une cabine qui chute.
+  - **Le Préposé** : une salle d'attente sans fin, des tampons REFUSÉ qui interdisent une compétence.
+  - **Le Portrait de famille** : quatre membres à abattre dans l'ordre de la photo.
+  - **Le Locataire du Reflet** : il copie votre barre de compétences et votre apparence.
+  - **La Fréquence Zéro** : invisible hors de portée des radios allumées.
+  - **[DONNÉES SUPPRIMÉES]** : il caviarde votre interface et le sol.
+  - **Le Dormeur** : détruire ses organes sans le réveiller.
+  - **Celui qui compte** : un cache-cache dans une aire de jeux géante.
+  - **Le Voyageur à rebours** : il vit le temps à l'envers.
+- Victoire : une pluie de butin, et un pan de censure arraché au **dossier** de l'anomalie. Mort : vous êtes rendu à la carte, sans écran de mort. Dans les deux cas, on revient exactement là où l'on était.
+- **L'île du Bureau** au refuge, reliée par un pont : hall et accueil de l'**Agent Smith**, archives, salle de confinement (une cellule vitrée par anomalie, qui se remplit avec vos progrès), salle de surveillance et **bureau sombre** où l'on lit les dossiers.
+- Un dossier complet permet de **fabriquer l'artefact** de l'anomalie, un légendaire exclusif ; le dossier est alors détruit puis réimprimé caviardé. Dix artefacts : **Pose de plâtre**, **Bouton −13**, **Tampon APPROUVÉ**, **Photo de groupe**, **Reflet non autorisé**, **Casque Fréquence 0**, **Feutre Noir**, **Sommeil profond**, **Toupie**, **Montre à rebours**, chacun avec son effet et ses effets visuels.
+- **Accréditation** : chaque section déclassifiée donne un point à dépenser sur la borne du hall (18 fiches en trois branches, Terrain, Archives et Confinement ; badge du niveau I au niveau Ø).
+- **Lignes classifiées** : le butin des anomalies peut porter des lignes scellées, à déclassifier sur la table lumineuse des archives (une ligne au choix parmi trois).
+- Écran titre, musique, thème « Classifié », portail, traînée et familier de ligue.
+
+### Reliquaire des Cendres (personnages en Solo)
+- L'équivalent solo de l'hôtel des ventes, ouvert avec les Terres errantes. Les monstres, les terres conquises et les objets recyclés donnent de la **Cendre d'âme** ; la **Renommée** accumulée donne des points d'arbre.
+- **Arbre** en quatre branches : Abondance (quantité, matériaux), Éclat (rareté), Affinité (choisir les types d'objets recherchés) et Augures.
+- **Augures** : des contrats à accomplir dans les Terres errantes (conquérir, abattre des élites rares, sans perdre de vie, en un temps limité) contre des rares, un légendaire d'un emplacement choisi, des cristaux ou de la Cendre.
+- Au refuge, un îlot accueille l'**Arbre des Cendres** : jeune pousse éteinte au début, il grandit avec chaque point placé et porte un fruit par Augure. Le phare des Naufrageurs s'allume au large une fois la campagne finie.
+
+### Cartes de Présage et la Voyante
+- Dix jeux de **cartes de Présage** tombent dès le niveau de zone 10, plus souvent sur les gardiens et les élites. Un jeu complet s'échange contre un légendaire ou des matériaux (braises, cellules, cristaux, voiles, cendres).
+- **Sélène, la Voyante**, s'installe au refuge dans une grande tente rayée violet et or. Le tirage se joue sous un ciel astrologique animé : éventail de cartes, retournement, charge lumineuse, révélation. Thème musical et sons propres.
+- Les cartes ont leur type dans le filtre de butin ; un inventaire plein ne fait perdre aucune carte.
+
+### Hauts faits
+- Nouvel écran (menu de droite) : 125 hauts faits en catégories (Héros, Campagne et Cauchemar I à V, Terres errantes, Massacre, Collection, Ligues) et dix hauts faits pour chaque classe. Points et sept rangs de prestige. Un bandeau et un son saluent chaque nouveau haut fait.
+
+### BD d'introduction et voix du héros
+- Une nouvelle partie s'ouvre sur une **BD animée** d'une trentaine de secondes : un naufrage en sept temps forts, cases peintes, personnages et décor qui bougent, onomatopées et bruitages. Espace pour avancer, Échap pour passer. On se réveille ensuite sur la plage.
+- **Le héros parle** : plus de soixante-dix répliques, une voix d'homme et une voix de femme selon la silhouette (arrivée dans une zone, gardiens, montée de niveau, légendaire, vie basse, refuge, scènes). Sous-titres en français et en anglais. Nouveau curseur **Dialogues** dans les options de son.
+
+### Campagne
+- **Le Galion Noir** (acte III) : abordage d'un navire géant en pleine mer, sur plusieurs étages (gaillard, pont, batterie, cale, cabine), avec la mer qui file et le roulis.
+- **Le Repaire de Barbe-Cendre** devient une grotte marine fortifiée : ponton, tunnel, passerelles au-dessus de l'eau noire, îlot-batterie, fort et salle ouverte sur le navire amiral.
+- **Nouveaux gardiens** : Quartier-maître cendré, Gardien du récif, Baleine revenante, Sorcier d'os, Wyrm de givre, Gardien des chaînes.
+- **Les Grands Salons** (acte II) bien plus grands : galerie des musiciens, salon au foyer, cabinet, antichambre ; tapis, tableaux, statues, lustres.
+- **Castel** : rais de lumière des vitraux, bougies vacillantes, geôles qui gouttent, nef aux encensoirs, chemin de ronde sur la mer d'orage. Eau des geôles refaite et scintillement des sols corrigé.
+- **Fonds marins** retracés : pont couché du Léviathan et sa cale, canyon de corail et grotte de la perle, avenue à colonnades et sanctuaire des Dunes Pâles.
+- **Glacier des Chaînes** : chaînes visibles sous la glace, gardiens figés dans la glace, chaînes qui gémissent, crevasses éclairées.
+- **Trône du Volcan** : débris de la Flèche dans la lave, cercle rituel de Sévrin et ses obélisques qui suivent les phases du combat, bombes de lave, mer de lave refaite. Les fumerolles des Coulées Fumantes s'ouvrent dans le sol.
+- **Acte I** : cinq musiques originales, une par zone ; sons placés dans le décor ; lapins, biches et rats ; cimetière plus lisible. Catacombes : marches et dais du tombeau praticables, dallage refait, brume rase, sol plus rapide à afficher. Marais : eau brun-olive avec reflets.
+- Les rencontres sont mieux réparties, avec des monstres isolés qui errent ; les gardiens contournent le décor au lieu de le traverser.
+- En campagne, une seule mécanique de ligue au plus par carte (10 % de chance).
+- Plus de ralenti à la mort d'un gardien.
+
+### Terres errantes
+- **Tracés dédiés** : désert (erg et caravane, canyon rouge aux arches, plateau venteux dans la tempête), volcan (forêt pétrifiée, grottes d'obsidienne, fonderie), et une identité propre aux requins, aux grottes murmurantes et aux variantes de la Flèche.
+
+### Classes, talents et passe
+- **Arbres de classe refondus** : six ou sept voies courtes par classe au lieu de quatre voies de trois nœuds. **Fortification** en trois temps (Fortification, Rempart ardent, Bastion). Le Conduit de l'Arcaniste rejoint le Bouclier de mana. Les points de classe sont rendus une fois.
+- **Talents** : arbres en petit → moyen → légendaire, liens entre colonnes voisines, chaque « −coût en mana » apporte aussi une stat de l'arbre (−2 par rang). Tous les points de talent sont rendus une fois.
+- Écran des **Talents** en plein écran : choix du dieu en panthéon (carrousel), bannières des arbres, sélecteur de talent majeur en grandes cartes. Icônes des talents légendaires.
+- **Passe** : 21 défis donnent chacun un point de talent au héros qui les réussit (120 points au total) ; rattrapage des défis déjà atteints, réclamation par ligne ou en lot.
+- Le nom de la classe s'accorde à la silhouette.
+- **Volée de Lames** renforcée (multiplicateur d'arme 0,80 → 1,25).
+
+### Combat et butin
+- **Dix nouveaux affixes d'élite** : Régénérant, Ardent, Foudroyant, Insaisissable, Drainant, Phasique, Meneur, Scissipare, Bastion, Furieux. Chaque affixe se voit sur le monstre. En Cauchemar, les élites en portent davantage, et chaque affixe en plus améliore le butin.
+- **Malédictions** : sceaux au sol et aura maudite redessinés.
+- **Filtre de butin** : éditeur refait en plein écran (règles en cartes, phrase en clair, aperçu réel de l'étiquette et du faisceau, sons à écouter). Nouvelles règles de quantité pour les piles de matériaux et **mise en valeur** en trois paliers (éclat, embrasement, jackpot). Le butin déjà au sol suit le nouveau filtre.
+- **Flux de ramassage** à gauche de l'écran (icône, nom, quantité cumulée, amélioration, légendaire).
+- Gemmes et ressources aimantées arrivent plus vite.
+
+### Interface
+- **Personnage** : format compact à droite (sans mettre le jeu en pause) ou plein écran, héros en 3D, matériaux en cases.
+- **HUD** : barre d'expérience en dix segments et médaillon du niveau, alerte de vie basse sous 30 % (liseré, chiffres rouges, voile en option), effets actifs au-dessus de la vie.
+- **Options**, pause et confirmations au nouveau style ; bouton fermer en losange sur toutes les fenêtres ; les fenêtres s'ouvrent depuis leur centre.
+- **Cosmétiques** : cartes avec un vrai rendu de chaque apparence, badges, jauges de collection.
+- **Carte de campagne de l'acte I** en plein écran : mer transparente, relief texturé.
+- **Création** : fiche de classe qui défile, arme de départ dans l'aperçu.
+- **Manette** sur tous les nouveaux écrans (Compétences, Classe, Forge, Talents, sélecteurs) : légendes des boutons, curseur virtuel, ○ ferme le sélecteur.
+- **Tutoriel** revu pour les nouveaux écrans et le refuge, avec un bouton OK sur les étapes à lire.
+
+### Refuge
+- Pas sur le parquet de la maison, ombres de nuages qui défilent, une faille dans le sable de la plage sud, pluie qui arrive peu à peu.
+- Nouvelles îles : le Bureau, le Reliquaire, la tente de la Voyante.
+
+### Exploration spatiale
+- Expéditions plus courtes (environ cinq astéroïdes à combattre), cellules sans plafond, crevasses ouvertes sur le vide, cinq ambiances d'astéroïde, sol plus net, sons de fusée.
+- Écran de l'astronaute harmonisé ; le ciel spatial ne « clippe » plus.
+
+### Décors et performances
+- Les modèles du décor viennent maintenant chacun de leur propre fichier Blender (environ 280 modèles refaits : refuge, Castel, côte, galion, volcan, neige, Flèche, espace, portails, butin).
+- Cartes précalculées à jour : chargements bien plus courts (forêt profonde 8 s → 1,2 s, refuge 6 s → 3,4 s).
+- Moins de saccades en combat (particules et traînées réutilisées, ramassage groupé), sol des Catacombes plus léger.
+
+### Corrections
+- Les spectres et nobles vampires ne soignent plus leurs alliés.
+- Les gardiens de l'acte I sont vulnérables dès leur entrée.
+- Plus de blocage sur les rochers des fumerolles ; ponts de neige, du volcan et des falaises plus sûrs, murs invisibles sur les ponts de corde.
+- Les morts-vivants des embuscades du Domaine peuvent être touchés dès qu'ils sortent du sol.
+- La musique du refuge ne continue plus sur l'astéroïde ; les menus plein écran mettent vraiment la musique du monde en pause.
+- La Gravure Runique est réservée au Graveur de Runes (niveau 5 et plus).
+
 ## 0.9.0 — La campagne en cinq actes
 La campagne est réécrite en cinq actes, de la Forêt de Verdeclat au Trône du Volcan. Seize cartes ont été créées ou entièrement refaites, avec chacune son ambiance et ses sons. On y suit enfin l'Homme de Cendre. S'y ajoutent des écrans de Compétences, de Classe et de Forge en plein écran, et un refuge agrandi. Bon jeu !
 
