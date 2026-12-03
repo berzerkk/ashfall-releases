@@ -1,5 +1,46 @@
 # Journal des modifications
 
+## 0.11.0 — Le Briseur
+Une nouvelle classe, **le Briseur**, fait trembler le sol à chaque coup. **La Lisière**, la toute première carte, est entièrement refaite : on remonte une rivière depuis la plage, de pont en cascade, à travers une forêt de plus en plus dense. Le **Codex** montre désormais toutes les cartes vues du ciel, et les armes à deux mains, le Tourbillon et les effets des compétences gagnent en netteté. Bon jeu !
+
+### Nouvelle classe : le Briseur
+- **Fracas** : chaque attaque qui touche déclenche une onde de choc physique en zone sur la cible (100 % des dégâts de l'arme), avec sa recharge, ses charges et son Accumulation. Médaillon dédié dans le HUD ; ses supports se règlent dans l'écran Compétences.
+- Départ avec **Taillade Croisée**, à l'épée, à la hache ou à la masse. Arbre de 13 nœuds autour de la recharge de Fracas, de sa zone et du Brise-armure.
+- Onde de choc qui déforme l'image, front incandescent, poussière, éclats et sons propres. Seize icônes peintes pour la classe et son arbre.
+
+### La Lisière refaite
+- **On remonte la rivière** : de la plage du naufrage à son embouchure, puis le long de ses berges vers le nord. Deux ponts de bois (planches qui sonnent sous les pas, sans empreintes), **deux cascades**, une montée rocheuse le long de la chute et un plateau où la forêt devient de plus en plus dense.
+- **Eau de rivière** transparente : lit de galets sous un filtre bleu-vert, courant dessiné en traits nets, poissons qui passent, estuaire où la rivière se mêle à la mer. Petites crêtes de vague au large.
+- **Sons localisés** : la mer s'éteint en s'éloignant, nappe de forêt et d'oiseaux, rivière qui court, grondement des cascades. Ombres de nuages qui passent.
+- Décor : débris du naufrage dont certains brûlent encore (flammes sur toute la longueur du bois, braises), nouveaux rochers taillés, fougères au vent, sente lissée, berges sans cassure, plus de feuilles qui voltigent, papillons remis à l'endroit.
+- **Plus de mur invisible sans obstacle** : on peut descendre jusqu'à la rivière, rochers au départ de la plage. Points de réapparition juste avant chaque pont.
+
+### Codex
+- Onglet **Cartes** : toutes les cartes (et le refuge) vues de très haut, avec zoom, quadrillage (A1, B1…) et bouton **Visiter** pour parcourir une carte sans monstres, en vol libre.
+- Onglet **Modèles 3D** : visionneuse de tous les modèles du jeu, avec les cartes où on les croise.
+
+### Combat et animations
+- **Armes à deux mains** : variantes à deux mains de tous les gestes d'attaque. À la sélection du personnage, le héros se tient debout, l'arme plantée devant lui, les deux mains sur le manche.
+- **Tourbillon** refait : buste penché, jambes serrées, vortex de vent au sol et croissants nets.
+- **Fendoir** : croissant net sur toute la longueur de la lame, quelle que soit la zone ; portée de base 125 → 100. Geste de taille refait, corps entier.
+- **Netteté des effets** : particules plus fines, ondes au front franc, impacts en traits colorés, plus de flashs blancs qui délavaient le sol.
+- **Montée de niveau** refaite (Aube dorée), et deux cosmétiques de montée de niveau : Nova et Mise à jour.
+
+### Monstres
+- **Grumm, Roi des Trolls** refait (corps sculpté d'un seul tenant, visage expressif, nouvelles animations), **crabe** et **loup** refaits.
+- Les goules de la Lisière deviennent des **gobelins**.
+
+### Terres errantes
+- Une seule mécanique par le tirage naturel ; les bonus de l'Arbre des Terres et de l'Accréditation s'ajoutent chacun pour leur mécanique.
+- Six cartes jouent désormais sur leurs tracés dédiés.
+
+### Interface et corrections
+- Polices et icônes nettes à toute échelle d'interface.
+- Début de partie : caméra posée pendant le choix des touches, HUD qui apparaît en fondu, Cliquetis plus visible, monnaies et gemmes ramassées avec la touche Ramasser.
+- Liens Instagram, TikTok, YouTube et Discord sur l'écran titre.
+- Plus de message « Pas assez de charges d'élixir ».
+- Sons du jeu exporté rétablis, BD d'introduction réparée.
+
 ## 0.10.0 — Classifié
 La plus grosse mise à jour d'Ashfall. Une nouvelle ligue, **Classifié**, ouvre le Bureau et ses dix anomalies. Les héros en Solo reçoivent le **Reliquaire des Cendres**, la Voyante lit les **cartes de Présage**, et les **Hauts faits** gardent la trace de tout ce que vous accomplissez. Le voyage commence par une **BD d'introduction**, le héros prend la parole, et la campagne gagne de vrais gardiens, de nouvelles cartes et une passe complète sur ses décors. Bon jeu !
 
